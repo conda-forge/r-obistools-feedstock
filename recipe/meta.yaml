@@ -3,14 +3,14 @@
 
 package:
   name: r-obistools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url: https://github.com/iobis/obistools/archive/{{ version }}.tar.gz
   sha256: 7260d7e8773492e82eda82ff0f3eddbf81474c78ce1a216163f1dd8e191fc3de
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
